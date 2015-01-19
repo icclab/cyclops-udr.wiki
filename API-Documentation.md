@@ -4,7 +4,8 @@
 
 **Type** : Post <br/>
 **Headers**:  None <br/>
-**Parameters** : None
+**Parameters** : None <br/>
+**Response Code** : 200
 
 **Request**
  ```json
