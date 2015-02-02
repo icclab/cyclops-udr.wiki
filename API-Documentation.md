@@ -1,9 +1,70 @@
+### User Usage data
+**URL** `http://localhost:8080/udr/usage`
+
+**Type** : Get <br/>
+**Headers**:  None (OAuth will be integrated in future release)<br/>
+**Parameters** : <br/>
+userid : String<br/>
+from : Date (Ex: 2015-01-12 01:10:00)<br/>
+to : Date (Ex: 2015-01-13 09:30:00)<br/>
+<br/>
+**Response Code** : 200<br/>
+**Request** : None<br/>
+
+**Response**
+ ```json
+{
+  "userid": "49588f5cea984040bc05d871eff67d2f",
+  "time": {
+    "to": "2015-01-12 01:10:00",
+    "from": "2015-01-12 01:01:00"
+  },
+  "usage": {
+    "openstack": [
+      {
+        "name": "network.incoming.bytes",
+        "columns": [
+          "time",
+          "sum"
+        ],
+        "points": [
+          [
+            0,
+            52200714
+          ]
+        ]
+      },
+      {
+        "name": "cpu_util",
+        "columns": [
+          "time",
+          "sequence_number",
+          "avg"
+        ],
+        "points": [
+          [
+            1421024460734,
+            124666640001,
+            74.31932
+          ],
+          [
+            1421024460734,
+            124666550001,
+            0.7899716
+          ]
+        ]
+      }
+    ]
+  }
+}
+```
+***
 ### External Data Insertion (PaaS/SaaS)
 
 **URL** `http://localhost:8080/udr/ext/{app_name}`
 
 **Type** : Post <br/>
-**Headers**:  None <br/>
+**Headers**:  None (OAuth will be integrated in future release)<br/>
 **Parameters** : None <br/>
 **Response Code** : 200
 
