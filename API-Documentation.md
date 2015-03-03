@@ -1,4 +1,4 @@
-### User Usage data
+### 1. User Usage data
 **URL** `http://localhost:8080/udr/usage`
 
 **Type** : Get <br/>
@@ -59,7 +59,7 @@ to : Date (Ex: 2015-01-13 09:30:00)<br/>
 }
 ```
 ***
-### External Data Insertion (PaaS/SaaS)
+### 2. External Data Insertion (PaaS/SaaS)
 
 **URL** `http://localhost:8080/udr/ext/{app_name}`
 
@@ -85,6 +85,43 @@ to : Date (Ex: 2015-01-13 09:30:00)<br/>
   }
 ]
 ```
+
+**Response**
+```json
+{
+    "timestamp": "2015-01-19T14:17:04.588+01:00",
+    "status": "Success",
+    "message": "Data saved into the DB"
+}
+```
+***
+
+### 3. Selected Meter List
+
+**URL** `http://localhost:8080/udr/meters`
+
+**Type** : Post <br/>
+**Headers**:  None (OAuth will be integrated in future release)<br/>
+**Parameters** : None <br/>
+**Response Code** : 200
+
+ **Request**
+```json
+[
+  {
+    "name" : "meterselection",
+    "columns" : ["time", "source", "metersource", "metertype", "metername", "status"],
+    "points" : [
+      [1425282733089, "cyclops-ui", "openstack", "cumulative", "cpu_util", 1],
+      [1425282733089, "cyclops-ui", "openstack", "gauge", "network.incoming.bytes", 0]
+    ]
+  }
+] 
+```
+####Info
+Status = 0 : Meter is not selected for usage metrics collection <br/>
+Status = 1 : Meter is selected for usage metrics collection
+Source : Application which has enabled/disabled the meter for usage data collection 
 
 **Response**
 ```json
