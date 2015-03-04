@@ -112,11 +112,11 @@ to : Date (Ex: 2015-01-13 09:30:00)<br/>
     "name" : "meterselection",
     "columns" : ["time", "source", "metersource", "metertype", "metername", "status"],
     "points" : [
-      [1425282733089, "cyclops-ui", "openstack", "cumulative", "cpu_util", 1],
-      [1425282733089, "cyclops-ui", "openstack", "gauge", "network.incoming.bytes", 0]
+      [1425466343000, "cyclops-ui", "openstack", "gauge", "cpu_util", 1],
+      [1425466343000, "cyclops-ui", "openstack", "cumulative", "network.incoming.bytes", 0]
     ]
   }
-] 
+]
 ```
 ####Info
 Status = 0 : Meter is not selected for usage metrics collection <br/>
