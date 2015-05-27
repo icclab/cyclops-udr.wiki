@@ -78,7 +78,8 @@ to : Date (Ex: 2015-01-13 09:30:00)<br/>
 [
   {
     "metadata": {
-      "source": "mysql"
+      "source": "mysql",
+      "metername": "table"
     },
     "usage": [
       {
