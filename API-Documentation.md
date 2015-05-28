@@ -78,12 +78,12 @@ to : Date (Ex: 2015-01-13 09:30:00)<br/>
 [
   {
     "metadata": {
-      "source": "mysql",
-      "metername": "database"
+      "source": "mysql"
     },
     "usage": [
       {
         "usage": 3,
+        "metername": "database",
         "userid": "fName.lName",
         "timestamp": 1421673128
       }
