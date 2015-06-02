@@ -1,7 +1,7 @@
 ### 1. User Usage data
-**URL** `http://localhost:8080/udr/usage`
-
-**Type** : Get <br/>
+**API**: /usage <br/>
+**URL** `http://IP_Addr:PORT/{context_name}/usage` <br/>
+**Type**: Get <br/>
 **Headers**:  None (OAuth will be integrated in future release)<br/>
 **Parameters** : <br/>
 userid : String<br/>
@@ -66,8 +66,8 @@ to : Date (Ex: 2015-01-13 09:30:00)<br/>
 ***
 ### 2. External Data Insertion (PaaS/SaaS)
 
-**URL** `http://localhost:8080/udr/ext`
-
+**API**: /ext/app<br/>
+**URL** `http://IP_Addr:PORT/{context_name}/ext/app` <br/>
 **Type** : Post <br/>
 **Headers**:  None (OAuth will be integrated in future release)<br/>
 **Parameters** : None <br/>
@@ -104,8 +104,8 @@ to : Date (Ex: 2015-01-13 09:30:00)<br/>
 
 ### 3. Selected Meter List
 
-**URL** `http://localhost:8080/udr/meters`
-
+**API**: /meters<br/>
+**URL** `http://IP_Addr:PORT/{context_name}/meters` <br/>
 **Type** : Post <br/>
 **Headers**:  None (OAuth will be integrated in future release)<br/>
 **Parameters** : None <br/>
