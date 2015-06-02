@@ -66,7 +66,7 @@ to : Date (Ex: 2015-01-13 09:30:00)<br/>
 ***
 ### 2. External Data Insertion (PaaS/SaaS)
 
-**URL** `http://localhost:8080/udr/ext/{app_name}`
+**URL** `http://localhost:8080/udr/ext`
 
 **Type** : Post <br/>
 **Headers**:  None (OAuth will be integrated in future release)<br/>
