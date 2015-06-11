@@ -1,17 +1,16 @@
-### 1. User Usage data
-**API**: /usage <br/>
-**URL** `http://IP_Addr:PORT/{context_name}/usage` <br/>
+### 1. User Usage data record
+**API**: /usage/users/{user_id} <br/>
+**URL** `http://IP_Addr:PORT/{context_name}/usage/users/{user_id}` <br/>
 **Type**: Get <br/>
 **Headers**:  None (OAuth will be integrated in future release)<br/>
 **Parameters** : <br/>
-userid : String<br/>
 from : Date (Ex: 2015-01-12 01:10:00)<br/>
 to : Date (Ex: 2015-01-13 09:30:00)<br/>
 <br/>
 **Response Code** : 200<br/>
 **Request** : None<br/>
 
-**Response**
+**Example Response**
  ```json
 {
   "userid": "49588f5cea984040bc05d871eff67d2f",
@@ -64,7 +63,47 @@ to : Date (Ex: 2015-01-13 09:30:00)<br/>
 }
 ```
 ***
-### 2. External Data Insertion (PaaS/SaaS)
+### 2. Resource Usage data record
+**API**: /usage/resources/{resource_id} <br/>
+**URL** `http://IP_Addr:PORT/{context_name}/usage/resources/{resource_id}` <br/>
+**Type**: Get <br/>
+**Headers**:  None (OAuth will be integrated in future release)<br/>
+**Parameters** : <br/>
+from : Date (Ex: 2015-01-12 01:10:00)<br/>
+to : Date (Ex: 2015-01-13 09:30:00)<br/>
+<br/>
+**Response Code** : 200<br/>
+**Request** : None<br/>
+
+**Example Response**
+ ```json
+{
+  "resourceid": "test.external.meter1",
+  "time": {
+    "to": "2015-06-07 10:19:46",
+    "from": "2015-04-07 01:19:46"
+  },
+  "column": [
+    "time",
+    "sum",
+    "userid"
+  ],
+  "usage": [
+    [
+      0,
+      22148,
+      "piyush"
+    ],
+[
+      0,
+      97348,
+      "vinc"
+    ]
+  ]
+}
+```
+***
+### 3. External Data Insertion (PaaS/SaaS)
 
 **API**: /ext/app<br/>
 **URL** `http://IP_Addr:PORT/{context_name}/ext/app` <br/>
@@ -102,7 +141,7 @@ to : Date (Ex: 2015-01-13 09:30:00)<br/>
 ```
 ***
 
-### 3. Selected Meter List
+### 4. Update Meter List
 
 **API**: /meters<br/>
 **URL** `http://IP_Addr:PORT/{context_name}/meters` <br/>
@@ -137,4 +176,32 @@ Source : Application which has enabled/disabled the meter for usage data collect
     "message": "Data saved into the DB"
 }
 ```
+***
+
+### 5. Selected Meter List
+
+**API**: /meters<br/>
+**URL** `http://IP_Addr:PORT/{context_name}/meters` <br/>
+**Type** : GET <br/>
+**Headers**:  None (OAuth will be integrated in future release)<br/>
+**Parameters** : None <br/>
+**Response Code** : 200
+
+ **Request** None
+
+ **Response**
+```json
+{
+    "name" : "meterselection",
+    "columns" : ["time", "source", "metersource", "metertype", "metername", "status"],
+    "points" : [
+      [1425466343000, "cyclops-ui", "openstack", "gauge", "cpu_util", 1],
+      [1425466343000, "cyclops-ui", "openstack", "cumulative", "network.incoming.bytes", 0]
+    ]
+ }
+```
+####Info
+Status = 0 : Meter is not selected for usage metrics collection <br/>
+Status = 1 : Meter is selected for usage metrics collection
+Source : Application which has enabled/disabled the meter for usage data collection 
 ***
