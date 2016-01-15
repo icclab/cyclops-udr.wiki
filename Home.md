@@ -210,6 +210,17 @@ Status = 1 : Meter is selected for usage metrics collection
 Source : Application which has enabled/disabled the meter for usage data collection 
 ***
 
+### 6. Reloading Usage collection manually
+**For OpenStack**: /api <br/>
+**For CloudStack**: /scheduler/{command} <br/>
+**Commands**: force, status, start, stop, restart
+**Type**: Get <br/>
+**Headers**:  None (OAuth will be integrated in future release)<br/>
+**Parameters** : None <br/>
+**Response Code** : 200 <br/>
+**Request** : None<br/>
+
+***
 ### Components & Libraries Used
 * <a href="https://www.sensuapp.org">Sensu</a>
 * <a href="https://www.influxdb.com">InfluxDB</a>
