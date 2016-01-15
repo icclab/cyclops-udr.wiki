@@ -64,6 +64,8 @@ to : Date (Ex: 2015-01-13 09:30:00)<br/>
   }
 }
 ```
+**Troubleshooting**: if getting empty response make sure you have set up meterlist correctly
+
 ***
 ### 2. Resource Usage data record
 **API**: /usage/resources/{resource_id} <br/>
