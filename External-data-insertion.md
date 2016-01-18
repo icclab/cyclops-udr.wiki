@@ -36,3 +36,7 @@
 ```
 
 **Note**: external data insertion can be used both with OpenStack and CloudStack UDR
+
+***
+### Accessing UDR records and meterlist
+PaaS and SaaS external data insertion shares the same RESTful APIs as [resource consumption](https://github.com/icclab/cyclops-udr/wiki/Resource-consumption)
