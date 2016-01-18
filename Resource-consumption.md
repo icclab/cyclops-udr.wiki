@@ -106,46 +106,10 @@ to : Date (Ex: 2015-01-13 09:30:00)<br/>
   ]
 }
 ```
-***
-### 3. External Data Insertion (PaaS/SaaS)
 
-**API**: /ext/app<br/>
-**URL** `http://IP_Addr:PORT/{context_name}/ext/app` <br/>
-**Type** : Post <br/>
-**Headers**:  None (OAuth will be integrated in future release)<br/>
-**Parameters** : None <br/>
-**Response Code** : 200
-
-**Request**
- ```json
-[
-  {
-    "metadata": {
-      "source": "mysql"
-    },
-    "usage": [
-      {
-        "usage": 3,
-        "metername": "database",
-        "userid": "fName.lName",
-        "timestamp": 1421673128
-      }
-    ]
-  }
-]
-```
-
-**Response**
-```json
-{
-    "timestamp": "2015-01-19T14:17:04.588+01:00",
-    "status": "Success",
-    "message": "Data saved into the DB"
-}
-```
 ***
 
-### 4. Update Meter List
+### 3. Update Meter List
 
 **API**: /meters<br/>
 **URL** `http://IP_Addr:PORT/{context_name}/meters` <br/>
@@ -182,7 +146,7 @@ Source : Application which has enabled/disabled the meter for usage data collect
 ```
 ***
 
-### 5. Selected Meter List
+### 4. Selected Meter List
 
 **API**: /meters<br/>
 **URL** `http://IP_Addr:PORT/{context_name}/meters` <br/>
@@ -191,9 +155,9 @@ Source : Application which has enabled/disabled the meter for usage data collect
 **Parameters** : None <br/>
 **Response Code** : 200
 
- **Request** None
+**Request** None
 
- **Response**
+**Response**
 ```json
 {
     "name" : "meterselection",
@@ -210,7 +174,7 @@ Status = 1 : Meter is selected for usage metrics collection
 Source : Application which has enabled/disabled the meter for usage data collection 
 ***
 
-### 6. Reloading Usage collection manually
+### 5. Reloading Usage collection manually
 **For OpenStack**: /api <br/>
 **For CloudStack**: /scheduler/{command} <br/>
 **Commands**: force, status, start, stop, restart <br/>
