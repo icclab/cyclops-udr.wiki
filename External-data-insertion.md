@@ -35,4 +35,4 @@
 }
 ```
 
-**Note**: external data insertion can be used both in OpenStack and CloudStack metering deployments
+**Note**: external data insertion can be used both with OpenStack and CloudStack UDR
