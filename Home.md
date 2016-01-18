@@ -3,7 +3,7 @@
 Read API reference guides for:
 * OpenStack and CloudStack [resource consumption](https://github.com/icclab/cyclops-udr/wiki/Resource-consumption)
 * Usage for [event based metering](https://github.com/icclab/cyclops-udr/wiki/Event-based-metering)
-* PaaS and SaaS [external data usage](https://github.com/icclab/cyclops-udr/wiki/External-data-usage)
+* PaaS and SaaS [external data insertion](https://github.com/icclab/cyclops-udr/wiki/External-data-usage)
 
 ***
 ### Components & Libraries Used
