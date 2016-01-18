@@ -1,5 +1,3 @@
-# API reference guide
-
 ### 1. User Usage data record
 **API**: /usage/users/{user_id} <br/>
 **URL** `http://IP_Addr:PORT/{context_name}/usage/users/{user_id}` <br/>
