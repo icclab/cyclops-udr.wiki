@@ -1,5 +1,4 @@
 # API reference guide
-OpenStack and CloudStack resource usage
 
 ### 1. User Usage data record
 **API**: /usage/users/{user_id} <br/>
