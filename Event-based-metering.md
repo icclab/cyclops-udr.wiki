@@ -11,11 +11,8 @@ Event based metering expects RabbitMQ events to be in the following JSON structu
 }
 ```
 
-### Customisation
-As it can be seen in the example above, you can easily supplement fields with your own semantics and UDR microservice will automatically track those events for you.
-
-You only need to respect **start**/**stop** status, everything else will be propagated automatically.
+You only need to respect **start/stop**, everything else will be calculated and propagated by UDR automatically.
 
 ***
 ### Accessing UDR records and meterlist
-PaaS and SaaS external data insertion shares the same RESTful APIs as [resource consumption](https://github.com/icclab/cyclops-udr/wiki/Resource-consumption)
+Event based metering shares the same RESTful APIs as [resource consumption](https://github.com/icclab/cyclops-udr/wiki/Resource-consumption)
