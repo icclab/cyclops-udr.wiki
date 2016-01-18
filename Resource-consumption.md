@@ -219,11 +219,3 @@ Source : Application which has enabled/disabled the meter for usage data collect
 **Parameters** : None <br/>
 **Response Code** : 200 <br/>
 **Request** : None<br/>
-
-***
-### Components & Libraries Used
-* <a href="https://www.sensuapp.org">Sensu</a>
-* <a href="https://www.influxdb.com">InfluxDB</a>
-* <a href="https://tomcat.apache.org">Tomcat7</a>
-* <a href="https://httpd.apache.org">Apache2</a> 
-* <a href="https://restlet.com">RESTLET</a> 
