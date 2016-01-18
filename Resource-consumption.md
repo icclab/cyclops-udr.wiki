@@ -168,7 +168,7 @@ Source : Application which has enabled/disabled the meter for usage data collect
 ```
 ####Info
 Status = 0 : Meter is not selected for usage metrics collection <br/>
-Status = 1 : Meter is selected for usage metrics collection
+Status = 1 : Meter is selected for usage metrics collection <br/>
 Source : Application which has enabled/disabled the meter for usage data collection 
 ***
 
