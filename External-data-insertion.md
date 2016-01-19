@@ -37,4 +37,4 @@
 
 ***
 ### Accessing UDR records and meterlist
-PaaS and SaaS external data insertion shares the same RESTful APIs as [resource consumption](https://github.com/icclab/cyclops-udr/wiki/Resource-consumption)
+PaaS and SaaS external data insertion shares the same RESTful APIs as [resource usage](https://github.com/icclab/cyclops-udr/wiki/Resource-usage)
