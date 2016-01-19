@@ -1,8 +1,8 @@
 # Cyclops UDR Wiki
 
 Read API reference guides for:
-* OpenStack [resource usage](https://github.com/icclab/cyclops-udr/wiki/Resource-usage)
-* CloudStack [time usage](https://github.com/icclab/cyclops-udr/wiki/Time-usage)
+* OpenStack [resource usage](https://github.com/icclab/cyclops-udr/wiki/OpenStack)
+* CloudStack [time usage](https://github.com/icclab/cyclops-udr/wiki/CloudStack)
 * Event [based metering](https://github.com/icclab/cyclops-udr/wiki/Event-based-metering)
 * PaaS and SaaS [external usage insertion](https://github.com/icclab/cyclops-udr/wiki/External-data-insertion)
 
