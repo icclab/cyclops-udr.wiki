@@ -1,5 +1,5 @@
 ### 1. Usage collection
-CloudStack provides time based metering, which means always using percentage values over a specified window. Except for this, our CloudStack integration has the same RESTful APIs as [OpenStack](https://github.com/icclab/cyclops-udr/wiki/OpenStack).
+CloudStack uses time based metering, which means always using percentage values over a specified window. Except for this, our CloudStack integration has the same RESTful APIs as [OpenStack](https://github.com/icclab/cyclops-udr/wiki/OpenStack).
 
 ### 2. Internal scheduler
 **API**: /scheduler/{command} <br/>
