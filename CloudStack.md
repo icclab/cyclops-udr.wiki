@@ -1,15 +1,12 @@
 ### 1. Usage collection
-CloudStack uses time based metering for its resource usage, which means always having percentage usage over specified window.
+CloudStack provides time based metering, which means always using percentage values over a specified window. Except for this, CloudStack shares the same RESTful APIs as [OpenStack](https://github.com/icclab/cyclops-udr/wiki/OpenStack).
 
 ### 2. Internal scheduler
 **API**: /scheduler/{command} <br/>
 **URL** `http://IP_Addr:PORT/{context_name}/scheduler/{command}` <br/>
-**Commands**: force, status, start, stop, restart <br/>
+**Commands**: start, stop, status, force, restart <br/>
 **Type**: Get <br/>
 **Headers**:  None (OAuth will be integrated in future release)<br/>
 **Parameters** : None <br/>
 **Response Code** : 200 <br/>
 **Request** : None<br/>
-
-### 3. Accessing UDR records and meterlist
-CloudStack shares the same RESTful APIs as [OpenStack](https://github.com/icclab/cyclops-udr/wiki/OpenStack)
