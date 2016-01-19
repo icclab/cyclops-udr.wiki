@@ -171,13 +171,3 @@ Status = 0 : Meter is not selected for usage metrics collection <br/>
 Status = 1 : Meter is selected for usage metrics collection <br/>
 Source : Application which has enabled/disabled the meter for usage data collection 
 ***
-
-### 5. Reloading Usage collection manually
-**For OpenStack**: /api <br/>
-**For CloudStack**: /scheduler/{command} <br/>
-**Commands**: force, status, start, stop, restart <br/>
-**Type**: Get <br/>
-**Headers**:  None (OAuth will be integrated in future release)<br/>
-**Parameters** : None <br/>
-**Response Code** : 200 <br/>
-**Request** : None<br/>
