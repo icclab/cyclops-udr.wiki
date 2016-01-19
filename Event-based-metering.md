@@ -15,4 +15,4 @@ You only need to respect **start/stop**, everything else will be calculated and 
 
 ***
 ### Accessing UDR records and meterlist
-Event based metering shares the same RESTful APIs as [resource usage](https://github.com/icclab/cyclops-udr/wiki/Resource-usage)
+Event based metering shares the same RESTful APIs as [resource usage](https://github.com/icclab/cyclops-udr/wiki/OpenStack)
