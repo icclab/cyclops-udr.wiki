@@ -11,17 +11,11 @@
  ```json
 [
   {
-    "metadata": {
-      "source": "mysql"
-    },
-    "usage": [
-      {
-        "usage": 3,
-        "metername": "database",
-        "userid": "fName.lName",
-        "timestamp": 1421673128
-      }
-    ]
+    "source": "mysql",
+    "usage": 10,
+    "meterName": "database",
+    "userId": "fname.lname",
+    "timestamp": 1459236798
   }
 ]
 ```
