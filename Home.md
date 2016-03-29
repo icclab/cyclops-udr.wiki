@@ -7,7 +7,7 @@ Read API reference guides for:
 * PaaS and SaaS [external usage insertion](https://github.com/icclab/cyclops-udr/wiki/External-usage-insertion)
 
 Read Configuration guide for:
-* Variable documentation [configuration file](https://github.com/icclab/cyclops-udr/wiki/Configuration-Documentation)
+* Variable documentation [configuration file guide](https://github.com/icclab/cyclops-udr/wiki/Configuration-Documentation)
 
 
 ***
