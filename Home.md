@@ -6,6 +6,10 @@ Read API reference guides for:
 * Event [based metering](https://github.com/icclab/cyclops-udr/wiki/Event-based-metering)
 * PaaS and SaaS [external usage insertion](https://github.com/icclab/cyclops-udr/wiki/External-usage-insertion)
 
+Read Configuration guide for:
+* Variable documentation [configuration file](https://github.com/icclab/cyclops-udr/wiki/Configuration-Documentation)
+
+
 ***
 ### Components & Libraries Used
 * <a href="https://www.sensuapp.org">Sensu</a>
